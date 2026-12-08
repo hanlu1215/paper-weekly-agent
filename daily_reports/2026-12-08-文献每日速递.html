@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>2026-12-08-文献每日速递</title>
+  <style>
+    :root {
+      --bg: #f5f7fb;
+      --card: #ffffff;
+      --text: #1f2937;
+      --muted: #6b7280;
+      --accent: #0f766e;
+      --border: #dbe4ee;
+      --shadow: 0 18px 45px rgba(15, 23, 42, 0.08);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+      background: linear-gradient(180deg, #eef4ff 0%, #f5f7fb 30%, #f8fafc 100%);
+      color: var(--text);
+    }
+    .page {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 40px 20px 72px;
+    }
+    .hero {
+      background: rgba(255, 255, 255, 0.72);
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(219, 228, 238, 0.9);
+      border-radius: 28px;
+      padding: 28px 28px 24px;
+      box-shadow: var(--shadow);
+      margin-bottom: 28px;
+    }
+    .eyebrow {
+      display: inline-block;
+      color: var(--accent);
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      font-size: 12px;
+      margin-bottom: 10px;
+    }
+    h1 {
+      margin: 0;
+      font-size: clamp(30px, 4vw, 46px);
+      line-height: 1.1;
+    }
+    .hero-meta, .count {
+      color: var(--muted);
+      margin: 12px 0 0;
+      line-height: 1.7;
+    }
+    .paper-grid {
+      display: grid;
+      gap: 18px;
+    }
+    .paper-card {
+      display: grid;
+      grid-template-columns: 72px 1fr;
+      gap: 18px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 22px;
+      box-shadow: var(--shadow);
+    }
+    .paper-index {
+      width: 64px;
+      height: 64px;
+      border-radius: 18px;
+      display: grid;
+      place-items: center;
+      background: linear-gradient(135deg, #0f766e, #14b8a6);
+      color: white;
+      font-size: 24px;
+      font-weight: 800;
+    }
+    .paper-body h2 {
+      margin: 0 0 12px;
+      font-size: 24px;
+      line-height: 1.35;
+    }
+    .meta-list, .links {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 14px;
+    }
+    .meta-list li {
+      display: flex;
+      gap: 12px;
+      margin: 6px 0;
+      color: var(--muted);
+      line-height: 1.6;
+    }
+    .meta-list span:first-child {
+      min-width: 84px;
+      color: var(--text);
+      font-weight: 600;
+    }
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 8px;
+      margin-bottom: 18px;
+    }
+    .links a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .summary {
+      background: #f8fbff;
+      border: 1px solid #d9e6f2;
+      border-radius: 18px;
+      padding: 16px 18px;
+      line-height: 1.8;
+    }
+    .summary p {
+      margin: 0 0 12px;
+      white-space: pre-wrap;
+    }
+    .summary p:last-child {
+      margin-bottom: 0;
+    }
+    .empty {
+      color: var(--muted);
+    }
+    @media (max-width: 720px) {
+      .page { padding: 18px 12px 44px; }
+      .hero, .paper-card { padding: 18px; border-radius: 20px; }
+      .paper-card { grid-template-columns: 1fr; }
+      .paper-index { width: 52px; height: 52px; font-size: 20px; }
+      .meta-list li { display: block; }
+      .meta-list span:first-child { display: block; min-width: 0; margin-bottom: 2px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <header class="hero">
+      <div class="eyebrow">Paper Weekly Agent</div>
+      <h1>2026-12-08-文献每日速递</h1>
+      <p class="hero-meta">生成时间：2026-12-08<br>存档文件：2026-12-08-文献每日速递.html</p>
+      <p class="count">今日新增 21 篇。</p>
+    </header>
+    <section class="paper-grid">
+      
+    <section class="paper-card">
+      <div class="paper-index">1</div>
+      <div class="paper-body">
+        <h2>面向航拍尺度感知行人重识别的多尺度空间交互 Swin Transformer</h2>
+        <ul class="meta-list">
+          <li><span>作者</span><span>Song C.</span></li><li><span>来源</span><span>Scopus</span></li><li><span>发布时间</span><span>2027-05-01</span></li><li><span>DOI</span><span>10.1016/j.patcog.2026.115395</span></li><li><span>分类</span><span>Pattern Recognition, Article, Cited by: 0</span></li>
+        </ul>
+        <ul class="links"><li><a href="https://www.scopus.com/pages/publications/105058883943" target="_blank" rel="noreferrer">论文链接</a></li></ul>
+        <div class="summary">
+          <p>**研究背景：**  <br>航拍视角行人重识别面向无人机或高位监控中的跨摄像头行人匹配。受拍摄高度、视角和距离变化影响，行人目标常出现显著尺度差异，因此尺度感知成为该任务的重要需求。标题显示，论文关注如何借助 Swin Transformer 与多尺度空间交互提升航拍场景下的尺度适应性；但 Scopus 未提供摘要，现有方法的具体不足、任务定义细节及研究意义仍需结合全文确认。</p>
+<p>**研究思路：**  <br>从标题可归纳，作者可能以 Swin Transformer 为骨干</p>
+        </div>
+      </div>
+    </section>
+    
+
+    <section class="paper-card">
+      <div class="paper-index">2</div>
+      <div class="paper-body">
+        <h2>面向无人机场景变化描述的分层双变化协同学习</h2>
+        <ul class="meta-list">
+          <li><span>作者</span><span>Chen F.</span></li><li><span>来源</span><span>Scopus</span></li><li><span>发布时间</span><span>2027-05-01</span></li><li><span>DOI</span><span>10.1016/j.patcog.2026.115328</span></li><li><span>分类</span><span>Pattern Recognition, Article, Cited by: 0</span></li>
+        </ul>
+        <ul class="links"><li><a href="https://www.scopus.com/pages/publications/105058853757" target="_blank" rel="noreferrer">论文链接</a></li></ul>
+        <div class="summary">
+          <p>**研究背景：**  <br>无人机视觉与场景变化理解的应用需求正在增长，如何让模型用自然语言描述同一场景随时间发生的变化，是“无人机场景变化描述”任务的核心。标题显示该研究关注分层建模与“双变化”协同学习，但Scopus未提供摘要，现有方法、系统或研究路线存在哪些不足、同行方法为何不能充分解决问题，摘要未说明。论文想解决的核心问题可概括为面向无人机场景的变化描述建模与协同学习，其意义在于连接变化感知与语言表达。</p>
+<p>**研究思路：**  <br>从标题看，作者提出“分层双变化协同学习”方法，动机可能是利用分层结构处理场景变化的多尺度特征，并通过双变化协同机制关联变化表征与描述生成。它试图解决无人机视角下变化描述的建模困难，但具体方法细节、关键困难定义、验证方式与主要结论摘要均未说明，无法确认其真实实验设置与效果。</p>
+<p>**局限性：**  <br>由于Scopus未提供摘要，摘要中未提供足够信息判断具体局限性。适用场景是否受限、实验验证是否充分、是否依赖特定数据或仿真环境、是否缺少真实无人机系统验证等，均需查阅原文后才能评估。</p>
+<p>**值得关注：**  <br>该论文的任务设定将无人机场景变化感知与自然语言描述结合，分层与双变化协同思路可能为具身智能中的环境变化理解、语言交互和长期场景监测提供方法启发；其评价方式与系统设计仍需以原文验证，后续可关注变化描述任务在真实无人机平台上的泛化能力。</p>
+        </div>
+      </div>
+    </section>
+    
+
+    <section class="paper-card">
+      <div class="paper-index">3</div>
+      <div class="paper-body">
+        <h2>基于四维高斯泼溅重建的遮挡无人机最终落点锚定物理预测</h2>
+        <ul class="meta-list">
+          <li><span>作者</span><span>Gao Q.</span></li><li><span>来源</span><span>Scopus</span></li><li><span>发布时间</span><span>2027-04-01</span></li><li><span>DOI</span><span>10.1016/j.ress.2026.113978</span></li><li><span>分类</span><span>Reliability Engineering and System Safety, Article, Cited by: 0</span></li>
+        </ul>
+        <ul class="links"><li><a href="https://www.scopus.com/pages/publications/105058731941" target="_blank" rel="noreferrer">论文链接</a></li></ul>
+        <div class="summary">
+          <p>**研究背景：**  <br>无人机在遮挡场景中失事后，最终落点预测对搜救与风险评估具有现实需求。现有落点预测通常受观测不完整、遮挡和物理演化不确定性制约；但该文摘要未提供现有方法细节，故无法具体比较其不足。论文核心似在解决遮挡无人机最终静止位置的可信预测问题，意义在于把场景重建与物理约束结合。</p>
+<p>**研究思路：**  <br>从</p>
+        </div>
+      </div>
+    </section>
+    
+
+    <section class="paper-card">
+      <div class="paper-index">4</div>
+      <div class="paper-body">
+        <h2>TF-DC：面向射频无人机识别的时频深度分类框架</h2>
+        <ul class="meta-list">
+          <li><span>作者</span><span>{&#x27;fullname&#x27;: &#x27;Chunxu Luo&#x27;, &#x27;username&#x27;: &#x27;&#x27;}, {&#x27;fullname&#x27;: &#x27;Yuntian Hu&#x27;, &#x27;username&#x27;: &#x27;&#x27;}, {&#x27;fullname&#x27;: &#x27;Lihua Zhang&#x27;, &#x27;username&#x27;: &#x27;&#x27;}, {&#x27;fullname&#x27;: &#x27;Zhiyan Dong&#x27;, &#x27;username&#x27;: &#x27;~Zhiyan_Dong1&#x27;}</span></li><li><span>来源</span><span>OpenReview</span></li><li><span>发布时间</span><span>2026-12-31T00:00:00Z</span></li><li><span>分类</span><span>ICPR (4) 2026</span></li>
+        </ul>
+        <ul class="links"><li><a href="https://openreview.net/forum?id=48SK5BiyAk" target="_blank" rel="noreferrer">论文链接</a></li><li><a href="https://openreview.net/pdf?id=48SK5BiyAk" target="_blank" rel="noreferrer">PDF 链接</a></li></ul>
+        <div class="summary">
+          <p>**研究背景：**  <br>随着无人机应用扩展，反无人机系统需求上升，但识别精度不足与工程部署效率不高仍是关键制约。论文据此关注数据集构建与高效识别算法，试图提升基于射频（RF）信号的无人机识别能力，并形成可部署的统一流程。</p>
+<p>**研究思路：**  <br>针对上述难题，作者提出 TF-DC 框架：将 RF 信号转换为时频图像，构建面向无人机 RF 识别的时频图像数据集；设计轻量 CNN 模型 MobileUAV Network（MUN）分类，并把时频预处理与深度分类整合为统一流水线。该流水线部署于 NVIDIA Jetson Orin NX。在自定义无人机数据集上，MUN 准确率达 96</p>
+        </div>
+      </div>
+    </section>
+    
+
+    <section class="paper-card">
+      <div class="paper-index">5</div>
+      <div class="paper-body">
+        <h2>多车路径规划中的成本-效用权衡：k惩罚多仓库多旅行商问题的近似算法</h2>
+        <ul class="meta-list">
+          <li><span>作者</span><span>Wei Liang, Yuhang Weng, Qile He, Riheng Jia, Feilong Lin, Zhao Zhang</span></li><li><span>来源</span><span>arXiv</span></li><li><span>发布时间</span><span>2026-12-06T13:38:34Z</span></li><li><span>分类</span><span>cs.DS</span></li>
+        </ul>
+        <ul class="links"><li><a href="https://arxiv.org/abs/2612.09723v1" target="_blank" rel="noreferrer">论文链接</a></li><li><a href="https://arxiv.org/pdf/2612.09723v1.pdf" target="_blank" rel="noreferrer">PDF 链接</a></li></ul>
+        <div class="summary">
+          <p>**研究背景：**  <br>随着无人机、机器人等自主移动车队承担兴趣点服务任务，多仓库路径调度需要在有限服务能力下兼顾覆盖率与服务成本。传统多旅行商类研究多追求访问全部点或单纯最小化行程，难以表达“至少服务 k 个点”的最低服务要求，以及未服务点带来的异质惩罚。论文据此提出 k-PenMDMTSP，将服务下限与未服务惩罚统一进目标函数，试图在成本与效用之间取得可控折中。</p>
+<p>**研究思路：**  <br>针对该问题，作者关注多仓库（|R|≥2）情形，基于参数化原始-对偶框架与割基 LP 松弛构造下界，给出 2-近似算法。验证包括八个标准基准实例和校园布局巡逻仿真；结果表明经验表现依赖惩罚设置：贪心在基准上平均相对间隙更低，而近似算法在关键点高惩罚的校园仿真中将平均总成本较贪心降低 9.8%–19.6%，但运行时间更长。</p>
+<p>**局限性：**  <br>摘要未说明惩罚如何设定、k 与仓库数量的规模边界，也未给出真实车队部署验证；校园仿真结论对高惩罚关键点场景的依赖仍需更多实例检验，运行时间代价下的实时性亦未评估。</p>
+<p>**值得关注：**  <br>该工作把最低服务要求与未服务惩罚引入多机器人/多无人机巡检调度，为具身智能车队在覆盖不足时的“服务或放弃”决策提供可近似求解的建模方式；其成本-效用评价与基于割的 LP 下界思路，可启发后续多仓库巡逻、关键点优先保障与近似算法对比研究。</p>
+        </div>
+      </div>
+    </section>
+    
+
+    <section class="paper-card">
+      <div class="paper-index">6</div>
+      <div class="paper-body">
+        <h2>AeroPilot: Unifying Aerial Vision-Language Navigation through Skill Composition</h2>
+        <ul class="meta-list">
+          <li><span>作者</span><span>Shizhou Zhang, Zequan Wang, Yinghui Xing, Yang Jin, Le Liu, Di Xu, Peng Wang</span></li><li><span>来源</span><span>arXiv</span></li><li><span>发布时间</span><span>2026-12-06T10:54:17Z</span></li><li><span>分类</span><span>cs.RO</span></li>
+        </ul>
+        <ul class="links"><li><a href="https://arxiv.org/abs/2612.09613v1" target="_blank" rel="noreferrer">论文链接</a></li><li><a href="https://arxiv.org/pdf/2612.09613v1.pdf" target="_blank" rel="noreferrer">PDF 链接</a></li></ul>
+        <div class="summary">
+          <p>Aerial Vision-Language Navigation (AVLN) requires unmanned aerial vehicles (UAVs) to understand natural-language instructions and interact with their environments to complete navigation tasks. Existing methods often rely on navigation models or execution workflows tailored to specific benchmarks, which can require additional training or redesign to support different AVLN tasks. To bridge this gap, we propose AeroPilot, a unified agent framework that supports diverse AVLN tasks through reusable skills and a shared execution mechanism. AeroPilot organizes knowledge, perception, physical operations, and progress control into a shared skill library. A multimodal large language model (MLLM) selects and combines tools according to the instruction and interaction context, while a common runtime executes tool calls and returns feedback. To support long-horizon navigation, AeroPilot links observations, measured motion, tool calls, and their results in chronological order, and constructs the decision context through history compression, recent-interaction retention, and visual evidence selection. Experiments on UAV-Flow, AerialVLN-S, and TravelUAV show that, using only front-facing observations, AeroPilot improves success rates by 12.09-13.19 and 3.41-5.72 percentage points on the first two benchmarks, respectively. On TravelUAV, AeroPilot achieves an overall success rate only 0.29 percentage points below the reported result of the trained baseline model. Ablation studies further demonstrate the contributions of interaction history organization and reusable skills. The code will be released at https://lz6years.github.io/AeroPilot-Docs/.</p>
+        </div>
+      </div>
+    </section>
+    
+
+    <section class="paper-card">
+      <div class="paper-index">7</div>
+      <div class="paper-body">
+        <h2>UAVLM：通过内容感知Token剪枝实现无人机高效实时VLM</h2>
+        <ul class="meta-list">
+          <li><span>作者</span><span>Minne A. Schalekamp, Alexander van der Werff, Maruf A. Dhali</span></li><li><span>来源</span><span>arXiv</span></li><li><span>发布时间</span><span>2026-12-06T10:19:54Z</span></li><li><span>分类</span><span>cs.CV, cs.AI</span></li>
+        </ul>
+        <ul class="links"><li><a href="https://arxiv.org/abs/2612.09590v1" target="_blank" rel="noreferrer">论文链接</a></li><li><a href="https://arxiv.org/pdf/2612.09590v1.pdf" target="_blank" rel="noreferrer">PDF 链接</a></li></ul>
+        <div class="summary">
+          <p>**研究背景：**  <br>无人机自主化需要稳健的环境感知与推理，VLM虽具备强开放词汇视觉推理能力，但计算需求高，难以部署在资源受限的无人机系统上。现有路线尚未充分缓解视觉Token冗余带来的推理负担，因此论文关注在视觉编码器与投影层之间进行高效Token剪枝，以支撑实时部署。</p>
+<p>**研究思路：**  <br>作者提出免训练的两阶段Token剪枝架构UAVLM，第二阶段依据随机性或冗余性重新分配部分Token预算，以在压缩视觉输入的同时保留关键信息。论文在TextVQA、GQA、ScienceQA、MME、POPE和MME-RealWorld六个多模态基准上，用LLaVA-1.5、LLaVA-NeXT和LLaVA-FastViTHD三种变体定量评估，并通过自定义回顾式演示程序对代表性无人机视频影像做定性评估。结果显示，最多可丢弃90%视觉Token，LLaVA-1.5和LLaVA-NeXT仍保持超过92%的基线准确率，推理延迟最多降低67.2%；剪枝收益随基线Token数增加，定性场景描述在激进剪枝下仍可保留，准确率主要受模型和视频内容影响。</p>
+<p>**局限性：**  <br>摘要中未说明真实无人机机载闭环部署、功耗与端到端系统性能验证；定性评估基于回顾式演示程序，且基准多为通用多模态任务。两阶段剪枝的预算分配与超参数敏感性、不同无人机场景下的泛化性仍需更多证据判断。</p>
+<p>**值得关注：**  <br>该工作提示可在视觉编码器与投影层间引入免训练的内容感知Token压缩，并通过两阶段预算重分配兼顾随机性与冗余性。其多基准加无人机影像的评估思路，对具身智能和机器人实时多模态前端设计具有借鉴意义。</p>
+        </div>
+      </div>
+    </section>
+    
+
+    <section class="paper-card">
+      <div class="paper-index">8</div>
+      <div class="paper-body">
+        <h2>规则增强无人机视觉语言数据集与边缘可部署模型族</h2>
+        <ul class="meta-list">
+          <li><span>作者</span><span>Ahmed Elhagry, Salwa K. Al Khatib, Abdalla Swikir</span></li><li><span>来源</span><span>arXiv</span></li><li><span>发布时间</span><span>2026-12-06T08:24:02Z</span></li><li><span>分类</span><span>cs.CV</span></li>
+        </ul>
+        <ul class="links"><li><a href="https://arxiv.org/abs/2612.09508v1" target="_blank" rel="noreferrer">论文链接</a></li><li><a href="https://arxiv.org/pdf/2612.09508v1.pdf" target="_blank" rel="noreferrer">PDF 链接</a></li></ul>
+        <div class="summary">
+          <p>**研究背景：** 无人机视觉语言系统需定位小目标、遵循机器可检查的输出语法，并在机载算力内运行。通用视觉语言数据与模型往往难以同时兼顾可审计监督、结构化输出和边缘部署，单一聚合评测也易掩盖失败模式。论文试图以规则增强数据和可部署模型族缓解这一矛盾。</p>
+<p>**研究思路：** 作者将VisDrone、UAVDT、UA-DETRAC统一为189K对话、1.1M QA轮次和六类接地任务；用确定性几何、本体与策略检查约束模型生成监督，使参考可机器验证；并以对称跨模型评判、校准与一致性诊断、12模型紧凑评判压力测试及分层人工审计</p>
+        </div>
+      </div>
+    </section>
+    
+
+    <section class="paper-card">
+      <div class="paper-index">9</div>
+      <div class="paper-body">
+        <h2>Rack-to-Bin Hierarchical Localization and Visual Refinement for Autonomous UAV Warehouse Inspection</h2>
+        <ul class="meta-list">
+          <li><span>作者</span><span>Van Tong Nguyen, Thang Tran Viet, Van Bang Nguyen, Xiem HoangVan, Thanh Nguyen Canh</span></li><li><span>来源</span><span>arXiv</span></li><li><span>发布时间</span><span>2026-12-06T07:43:28Z</span></li><li><span>分类</span><span>cs.RO</span></li>
+        </ul>
+        <ul class="links"><li><a href="https://arxiv.org/abs/2612.09481v1" target="_blank" rel="noreferrer">论文链接</a></li><li><a href="https://arxiv.org/pdf/2612.09481v1.pdf" target="_blank" rel="noreferrer">PDF 链接</a></li></ul>
+        <div class="summary">
+          <p>Autonomous unmanned aerial vehicles (UAVs) provide a flexible solution for inventory inspection in indoor warehouses, where GPS signals are often unavailable and storage racks are arranged in narrow aisles. This paper presents an integrated UAV inspection system based on a fiducial-anchored coarse-to-fine strategy. First, the UAV navigates toward the target rack using a LiDAR-based OctoMap and a collision-aware path planner. After reaching the rack area, a rack-level AprilTag is detected and combined with the known rack geometry to estimate the nominal position of the selected bin. Because small position errors can remain after global navigation, a proportional visual-servoing method uses the QR code position in the camera image to refine the final inspection pose before decoding. The system is evaluated in a custom Gazebo warehouse with narrow aisles. Under Point-LIO localization, the proposed method increases the capture success rate from 10.42% to 86.05% of eligible trials and reduces the mean per-axis capture errors to approximately 2.3 cm. Local visual refinement further reduces the image-space alignment error from 212.67 to 24.34 pixels. These simulation results show improved final viewpoint accuracy for UAV inventory inspection in GPS-denied warehouses.</p>
+        </div>
+      </div>
+    </section>
+    
+
+    <section class="paper-card">
+      <div class="paper-index">10</div>
+      <div class="paper-body">
+        <h2>A Unified Control and Traceable Evaluation Platform for Multi-UAV Simulation: Implementation and Layered Pilot Evaluation</h2>
+        <ul class="meta-list">
+          <li><span>作者</span><span>Zhiyu Chen, Rongpei Tan, Bei Xie, Yi Zhang</span></li><li><span>来源</span><span>arXiv</span></li><li><span>发布时间</span><span>2026-12-06T04:01:14Z</span></li><li><span>分类</span><span>cs.RO</span></li>
+        </ul>
+        <ul class="links"><li><a href="https://arxiv.org/abs/2612.09370v1" target="_blank" rel="noreferrer">论文链接</a></li><li><a href="https://arxiv.org/pdf/2612.09370v1.pdf" target="_blank" rel="noreferrer">PDF 链接</a></li></ul>
+        <div class="summary">
+          <p>Multi-UAV simulation control requires consistent authority, command freshness, and execution evidence across interactive development and scripted experiments. We present a unified Python backend that combines device-scoped control, explicit source activation, execution-time validity checks, and request-to-execution tracing for three simulated vehicles. Development sessions and isolated fault experiments instantiate the same runtime and dynamics integration; experimental policy changes are restricted to a separate test profile. The evaluation distinguishes service acceptance, simulated control application, state delivery, and downstream presentation. A version-linked pilot bundle contains 59 automated runs. The 47 full-rule runs contain no oracle-flagged wrong execution or false rejection among 1,617 legal and 104 invalid protocol inputs, while targeted weakened-policy runs expose six wrong-execution events. A same-host endpoint script records 209 accepted motion requests with a client-side round-trip P95 of 35.271 ms. Separate Android, Unreal Engine, and synthetic-video observations establish component-level evidence. The audit also identifies recurring scheduler-protection transitions and incomplete yaw, retry, and visualization checks. The contribution is an implemented control-validity and tracing infrastructure with a bounded pilot evaluation; formal recovery trials and integrated phone-to-visualization validation remain open.</p>
+        </div>
+      </div>
+    </section>
+    
+
+    <section class="paper-card">
+      <div class="paper-index">11</div>
+      <div class="paper-body">
+        <h2>SE(3)下高阶控制屏障函数自适应</h2>
+        <ul class="meta-list">
+          <li><span>作者</span><span>Nicholas Mohammad, Nicola Bezzo</span></li><li><span>来源</span><span>arXiv</span></li><li><span>发布时间</span><span>2026-12-05T17:35:47Z</span></li><li><span>分类</span><span>cs.RO</span></li>
+        </ul>
+        <ul class="links"><li><a href="https://arxiv.org/abs/2612.09062v1" target="_blank" rel="noreferrer">论文链接</a></li><li><a href="https://arxiv.org/pdf/2612.09062v1.pdf" target="_blank" rel="noreferrer">PDF 链接</a></li></ul>
+        <div class="summary">
+          <p>**研究背景：**  <br>无人机在杂乱环境中安全导航仍是机器人难题。MPCC轨迹跟踪性能好，但复杂障碍几何下缺乏严格安全保证；CBF可提供形式化保证，却受限于简单动态系统。论文试图弥合高性能跟踪与形式化安全之间的鸿沟，在SE(3)场景下提升无人机避障安全性与可行性。</p>
+<p>**研究思路：**  <br>针对MPCC安全保证不足与CBF适用范围有限的矛盾，作者提出HOCBF赋能的MPCC框架，将基于滚动时域扫掠椭圆安全走廊的安全约束嵌入控制。为适应多样障碍几何并维持可行性，采用SAC策略在运行时动态调整HOCBF增益参数。摘要称通过大量仿真与无人机杂乱环境实验验证，表明该框架能施加安全约束并适应运行时参数调节；但未说明具体性能指标与对比结果。</p>
+<p>**局限性：**  <br>摘要未提供足够信息判断具体局限性。仍需关注SAC训练与部署的泛化性、学习调参是否影响形式化安全保证、实时计算负担、真实实验规模及复杂障碍覆盖程度；这些均需原文进一步验证。</p>
+<p>**值得关注：**  <br>该工作把高阶CBF、MPCC与学习型参数自适应结合，并在SE(3)位姿空间处理无人机安全导航，为具身智能中“形式化安全+学习增强”的控制设计提供思路；其滚动扫掠安全走廊与运行时增益调节也可启发自动驾驶和移动机器人避障研究。</p>
+        </div>
+      </div>
+    </section>
+    
+
+    <section class="paper-card">
+      <div class="paper-index">12</div>
+      <div class="paper-body">
+        <h2>群体EQA：多无人机具身问答</h2>
+        <ul class="meta-list">
+          <li><span>作者</span><span>Maojia Wu, Bairong Zhang, Hangzheng Yu, Qingle Wu, Wei Suo, Zhenxuan Zeng, Zetong Liu, Peng Wang</span></li><li><span>来源</span><span>arXiv</span></li><li><span>发布时间</span><span>2026-12-05T12:26:17Z</span></li><li><span>分类</span><span>cs.CV, cs.AI, cs.MA, cs.RO</span></li>
+        </ul>
+        <ul class="links"><li><a href="https://arxiv.org/abs/2612.08833v1" target="_blank" rel="noreferrer">论文链接</a></li><li><a href="https://arxiv.org/pdf/2612.08833v1.pdf" target="_blank" rel="noreferrer">PDF 链接</a></li></ul>
+        <div class="summary">
+          <p>**研究背景：**  <br>多无人机具身问答要求团队主动收集空间分布证据并作答，但现有基准多限于单智能体、室内或被动多视角，难以研究跨智能体证据整合与协同探索。论文据此提出户外仿真基准与集中式基线，为多机团队问答提供可控测试环境。</p>
+<p>**研究思路：**  <br>作者构建SwarmEQA，含47个AirSim场景、2192个标注任务及13152个由1至6架无人机执行的episode；匹配任务实例可在统一协议下比较答案质量与任务完成时间。SurveyCorps以固定大小循环记忆整合跨智能体上下文，用Flow-DiT动作头预测联合动作，并依累积证据判断团队终止，训练采用SFT后接GRPO。实验表明其准确率优于最强免训练主动基线，且扩至6机可显著降低最大单机轨迹长度并保持有竞争力准确率。</p>
+<p>**局限性：**  <br>摘要显示验证集中于AirSim仿真与手工标注任务，真实部署、通信延迟、感知噪声及动态障碍影响尚不明确；复杂开放环境与团队规模泛化仍需验证。</p>
+<p>**值得关注：**  <br>其匹配任务、不同团队规模的评测设计，以及循环记忆、联合动作预测和证据累积终止机制，为多机器人协同探索、具身问答与跨智能体证据融合提供可借鉴范式。</p>
+        </div>
+      </div>
+    </section>
+    
+
+    <section class="paper-card">
+      <div class="paper-index">13</div>
+      <div class="paper-body">
+        <h2>体素熵用于高效单木树干检测</h2>
+        <ul class="meta-list">
+          <li><span>作者</span><span>Kasparas Karlauskas, Povilas Treigys</span></li><li><span>来源</span><span>arXiv</span></li><li><span>发布时间</span><span>2026-12-05T10:33:26Z</span></li><li><span>分类</span><span>cs.CV</span></li>
+        </ul>
+        <ul class="links"><li><a href="https://arxiv.org/abs/2612.08757v1" target="_blank" rel="noreferrer">论文链接</a></li><li><a href="https://arxiv.org/pdf/2612.08757v1.pdf" target="_blank" rel="noreferrer">PDF 链接</a></li></ul>
+        <div class="summary">
+          <p>**研究背景：**  <br>森林点云单木检测需从大规模3D扫描中定位树干，但树冠点密集、邻域计算昂贵，窄高度带方法又依赖感兴趣区域，现有路线在效率与自动化间难以兼顾。体素熵衡量离散立方体内点分布均匀性，可粗尺度区分树干与树冠，且具线性时间复杂度，论文由此探索其提升个体树检测效率与自动化的潜力。</p>
+<p>**研究思路：**  <br>作者围绕计算负载和区域依赖，评估体素熵的三类用途：预过滤树冠点以降低邻域方法开销；自动识别窄高度带方法的感兴趣区域；以体素熵为唯一过滤特征后聚类，形成VEstems-det。验证覆盖ForestSemantic、Wan等基准及PLS、ULS和10个TLS样地。结果显示中等林下植被场景F1达0.95—0.98，挑战样地降至0.81；密集噪声PLS仍有竞争力，稀疏ULS仅具潜力，且支持无需地面分类或高度归一化的原始点云。</p>
+<p>**局限性：**  <br>方法在落叶条件、枝干遮挡或多粗萌条场景性能明显下降；ULS结论仅基于树干暴露子集，泛化性有限；PLS仅为“有竞争力”，未表明全面领先。归一化相对原始点云的中位F1差仅0.02但范围达-0.04至0.24，稳定性仍需考察。摘要未说明参数敏感性、实际耗时及更多林型验证。</p>
+<p>**值得关注：**  <br>该工作提示可将线性复杂度的体素熵作为森林机器人感知前端，先过滤树冠或生成ROI，再触发昂贵邻域搜索与聚类；其支持原始点云的思路可降低预处理依赖。跨TLS、</p>
+        </div>
+      </div>
+    </section>
+    
+
+    <section class="paper-card">
+      <div class="paper-index">14</div>
+      <div class="paper-body">
+        <h2>What Should We Generate for UAV Detection?</h2>
+        <ul class="meta-list">
+          <li><span>作者</span><span>Mengzhe Shi, Yuran Wang, Wenxuan Liu, Zhaofei Yu</span></li><li><span>来源</span><span>arXiv</span></li><li><span>发布时间</span><span>2026-12-05T10:00:09Z</span></li><li><span>分类</span><span>cs.CV</span></li>
+        </ul>
+        <ul class="links"><li><a href="https://arxiv.org/abs/2612.08738v1" target="_blank" rel="noreferrer">论文链接</a></li><li><a href="https://arxiv.org/pdf/2612.08738v1.pdf" target="_blank" rel="noreferrer">PDF 链接</a></li></ul>
+        <div class="summary">
+          <p>Generative augmentation expands the environmental coverage for small unmanned aerial vehicle (UAV) detection, but semantically distinct conditions can produce similar changes in detector features. We propose a detector-guided framework for selecting which adverse conditions to combine for training. A two-stage decoupled generation pipeline separates background editing from source-UAV integration, enabling annotation reuse and providing a shared target reference across conditions. A frozen detector trained on clean images measures paired changes in context features. Their similarities guide backward greedy selection through a coverage-redundancy objective. Experiments with five candidate conditions and two detector architectures show that selected two- to four-condition sets achieve higher external mean AP than on clean images and all condition sets, while exceeding the expected AP of uniform random selection at the same subset size. For selected three-condition sets, paired comparisons over 13 training seeds show significant gains over Full generation of 1.29 AP points for RT-DETRv2-S and 0.74 points for YOLO11m. The RT-DETRv2-S gain also remains significant against Full generation with a matched clean/generated sampling ratio.</p>
+        </div>
+      </div>
+    </section>
+    
+
+    <section class="paper-card">
+      <div class="paper-index">15</div>
+      <div class="paper-body">
+        <h2>Dynamic Airspace: A Benchmark for 4D Semantic Occupancy Generation for UAV</h2>
+        <ul class="meta-list">
+          <li><span>作者</span><span>Wenli Nong, Mingkang Zhou, Wenzhuo Zhou, Yixin Zhang, Lei Wang, Tianyu Wang, Yue Yao</span></li><li><span>来源</span><span>arXiv</span></li><li><span>发布时间</span><span>2026-12-05T04:55:56Z</span></li><li><span>分类</span><span>cs.CV, cs.AI</span></li>
+        </ul>
+        <ul class="links"><li><a href="https://arxiv.org/abs/2612.08574v1" target="_blank" rel="noreferrer">论文链接</a></li><li><a href="https://arxiv.org/pdf/2612.08574v1.pdf" target="_blank" rel="noreferrer">PDF 链接</a></li></ul>
+        <div class="summary">
+          <p>World models are becoming important for UAV embodied intelligence, as they enable agents to anticipate future environmental states before taking actions. However, many existing UAV world models still formulate world prediction primarily as 2D video generation, which overlooks the inherently 3D nature of UAV motion. Unlike ground agents, UAVs move freely in 3D space, and their future prediction should therefore capture 3D dynamic airspace, particularly changes in altitude along the vertical axis. Thus, in this paper, we present UAVX, a platform collecting large-scale data of dynamic 3D airspace for UAV world modeling. Specifically, we formulate future airspace prediction as 4D semantic occupancy generation, where the 3D occupancy and semantic state of the environment are predicted over time. We simulate UAV motion with 6-DoF control in large-scale 3D environments. As UAVX moves along 6-DoF trajectories, our system continuously records UAV observations together with the corresponding 4D semantic occupancy evolution, forming a large-scale benchmark for learning and evaluating future airspace prediction. Experimentally, we benchmark six representative methods on UAVX. The results show that existing methods generally struggle with 4D semantic occupancy generation under complex 6-DoF UAV motion, with temporal consistency remaining a major challenge. Even the best-performing method, GenieDrive, achieves only 65.31% on the temporal consistency metric. Meanwhile, our benchmark shows that methods that explicitly model the temporal evolution of UAV motion tend to achieve better performance, suggesting that motion-aware temporal modeling is a promising direction for future UAV world models. The project page is available at https://zlsbksdxl.github.io/UAVX-page/.</p>
+        </div>
+      </div>
+    </section>
+    
+
+    <section class="paper-card">
+      <div class="paper-index">16</div>
+      <div class="paper-body">
+        <h2>扭曲层空域设计：将无人机速度与航向关联至高度</h2>
+        <ul class="meta-list">
+          <li><span>作者</span><span>Victor L. Knoop, Serge P. Hoogendoorn</span></li><li><span>来源</span><span>arXiv</span></li><li><span>发布时间</span><span>2026-12-04T14:24:40Z</span></li><li><span>分类</span><span>physics.soc-ph</span></li>
+        </ul>
+        <ul class="links"><li><a href="https://arxiv.org/abs/2612.07543v1" target="_blank" rel="noreferrer">论文链接</a></li><li><a href="https://arxiv.org/pdf/2612.07543v1.pdf" target="_blank" rel="noreferrer">PDF 链接</a></li></ul>
+        <div class="summary">
+          <p>**研究背景：**  <br>城市低空无人机数量预计上升，相遇更频繁，带来安全风险并需要冲突解决。结构化空域有望减少冲突，但自由飞行缺乏统一的空间组织规则，难以同时管理大量巡航无人机。论文据此提出“扭曲层”空域规则，试图仅用高度规定速度与航向，从而降低相遇冲突并支持单机高效飞行。</p>
+<p>**研究思路：**  <br>作者让速度随高度线性增加、航向随高度线性旋转；同高度无人机速度相同、互不作用，每个航向在一系列递增速度的高度层可复现，类似地方道路、干道和高速。采用气体动理论冲突模型比较，巡航冲突率较自由飞行降低3至30倍。又将单机最短时间轨迹建模为最优控制，解析得出沿固定半径螺旋爬升，最优巡航高度随航程增加；长航程升至更高层收益递减，多个层耗时接近。PMP数值解验证，长航程螺旋更多圈进入更快层，短航程方向比距离更重要。</p>
+<p>**局限性：**  <br>摘要主要给出概念、冲突率模型和单机轨迹分析，真实城市环境、多无人机仿真及更现实假设均留待未来工作；摘要未说明风、障碍、通信、不同密度下的表现，也未提供实飞验证。具体适用边界和鲁棒性尚需进一步验证。</p>
+<p>**值得关注：**  <br>该工作把高度设计为速度—航向的结构化维度，提供类似道路分级的空域组织思路；气体动理论冲突评估结合最优控制/PMP轨迹求解，可启发城市空中交通、多机器人空域规则和具身系统交通管理研究。</p>
+        </div>
+      </div>
+    </section>
+    
+
+    <section class="paper-card">
+      <div class="paper-index">17</div>
+      <div class="paper-body">
+        <h2>Identifiability of Node Attributes and Unlabeled Functional Partitions under Markov Equivalence</h2>
+        <ul class="meta-list">
+          <li><span>作者</span><span>Tian Zhang</span></li><li><span>来源</span><span>arXiv</span></li><li><span>发布时间</span><span>2026-12-04T11:40:29Z</span></li><li><span>分类</span><span>cs.DM, cs.DS, math.ST</span></li>
+        </ul>
+        <ul class="links"><li><a href="https://arxiv.org/abs/2612.08179v1" target="_blank" rel="noreferrer">论文链接</a></li><li><a href="https://arxiv.org/pdf/2612.08179v1.pdf" target="_blank" rel="noreferrer">PDF 链接</a></li></ul>
+        <div class="summary">
+          <p>Observational data identify a Markov equivalence class (MEC) of directed acyclic graphs (DAGs). This paper studies when degree-based node attributes and the unlabeled partitions they induce are invariant across an MEC. Structural properties of joint direction-count supports in chordal graphs are established. For every pair of nonadjacent vertices, we prove that the joint support is row-convex and column-convex. The proof combines a two-branch boundary representation, discrete quasiconvexity and quasiconcavity of the branch boundaries, and a two-sided bridge between the branches. Another structural theorem guarantees that, for any chordal graph, vertex, forbidden set, and specified counting set, the attainable counts over prefix sets of perfect elimination orderings (PEOs) avoiding the forbidden set form an integer interval when nonempty. These structural results yield identifiability criteria. Node-attribute identifiability is equivalent to singleton marginal attribute support, while invariance of pairwise co-membership characterizes identifiability of the unlabeled partition. An exact target-pair dynamic program computes joint supports by merging PEO histories with the remaining vertex set and target counts. We demonstrate its correctness and show that the worst-case number of reachable states is $Θ(2^m m^2)$ with \(m\) the chordal component size. We test the results on 29,281 five-node DAGs and their 8,782 MECs, and enumerate 98,626 nonadjacent target pairs. In the unmanned aerial vehicle (UAV) experiments, no MEC in the 90-topology family has a fully identifiable partition. A replication confirms that within-component pair instability exceeds cross-component pair instability. Code and experimental materials are available at https://github.com/T98764321/identifiability-node-attributes</p>
+        </div>
+      </div>
+    </section>
+    
+
+    <section class="paper-card">
+      <div class="paper-index">18</div>
+      <div class="paper-body">
+        <h2>飞艇锚定多无人机网络混合充电控制的增强参数化深度Q网络</h2>
+        <ul class="meta-list">
+          <li><span>作者</span><span>A K M Salman Hosain, Liyuan Zhang, Ran Zhang</span></li><li><span>来源</span><span>arXiv</span></li><li><span>发布时间</span><span>2026-12-04T06:37:03Z</span></li><li><span>分类</span><span>cs.NI</span></li>
+        </ul>
+        <ul class="links"><li><a href="https://arxiv.org/abs/2612.06950v1" target="_blank" rel="noreferrer">论文链接</a></li><li><a href="https://arxiv.org/pdf/2612.06950v1.pdf" target="_blank" rel="noreferrer">PDF 链接</a></li></ul>
+        <div class="summary">
+          <p>**研究背景：**  <br>多无人机网络受机载电池容量限制，任务现场常缺少地面充电设施，因此利用大载荷飞艇携带高容量能源进行空中补能成为有吸引力的方案。但有限充电资源与无人机随机能耗并存，充电请求、功率分配和接入优先级相互耦合，形成混合离散—连续决策问题；摘要显示现有方法难以充分兼顾连接性与传感器信息年龄（AoI）。</p>
+<p>**研究思路：**  <br>作者将多无人机充电调度建模为联合最大化连接性、最小化AoI的优化问题，在随机能耗和有限资源下同时决定离散充电请求、连续功率分配及无人机接入优先级。为此提出E-PDQN，以条件actor网络处理离散动作，并用解耦的离散—连续探索应对混合动作空间。仿真对比基准表明，其在长期回报和随机能耗鲁棒性上更优。</p>
+<p>**局限性：**  <br>摘要仅报告仿真结果，未说明真实飞艇—无人机系统验证、实验规模、能耗随机模型假设及不同场景泛化能力，因此实际部署可行性、安全性和公平性仍需进一步验证。</p>
+<p>**值得关注：**  <br>该工作把AoI、连接性与空中充电调度结合，并针对混合动作空间改造参数化DQN，对无人机续航管理、空天地协同和具身系统能量调度有借鉴意义；条件actor与解耦探索也可迁移到其他离散—连续控制任务。</p>
+        </div>
+      </div>
+    </section>
+    
+
+    <section class="paper-card">
+      <div class="paper-index">19</div>
+      <div class="paper-body">
+        <h2>PUFO: Proximal Utility-Guided Flow Optimization for High-Speed Visual Interception</h2>
+        <ul class="meta-list">
+          <li><span>作者</span><span>Zhongkai Chen, Xiaojia Xiang, Jiali Liu, Chao Yan, Han Zhou, Jie Jiang</span></li><li><span>来源</span><span>arXiv</span></li><li><span>发布时间</span><span>2026-12-04T03:07:41Z</span></li><li><span>分类</span><span>cs.RO</span></li>
+        </ul>
+        <ul class="links"><li><a href="https://arxiv.org/abs/2612.06760v1" target="_blank" rel="noreferrer">论文链接</a></li><li><a href="https://arxiv.org/pdf/2612.06760v1.pdf" target="_blank" rel="noreferrer">PDF 链接</a></li></ul>
+        <div class="summary">
+          <p>Autonomous high-speed interception with aerial robots is vital for security-critical applications. However, achieving fast and reliable interception with onboard monocular vision remains challenging, as it requires coordinating perception and high-speed control under partial observability and target uncertainty. In this article, we propose Proximal Utility-Guided Flow Optimization (PUFO), a flow-based online reinforcement learning framework for high-speed visual interception. PUFO models the action distribution using a conditional continuous normalizing flow that transforms Gaussian noise into actions conditioned on onboard observations, and updates the policy through a velocity-field proximal surrogate. To further shape the flow policy toward desirable behavior, we introduce a utility-guided matching mechanism to prioritize actions sampled from a reference policy using a utility critic and a behavioral proximity penalty. This mechanism guides policy improvement during training without adding deployment overhead. Extensive simulations demonstrate that PUFO outperforms state-of-the-art baselines in interception success, efficiency, and generalization under both in-distribution and out-of-distribution target motions. Outdoor flight experiments further validate zero-shot deployment on a physical quadrotor against moving ground and aerial targets, including interception of a cruising aerial target at 17.63 m/s.</p>
+        </div>
+      </div>
+    </section>
+    
+
+    <section class="paper-card">
+      <div class="paper-index">20</div>
+      <div class="paper-body">
+        <h2>AGI-Coop：真实世界空地基础设施协同感知数据集</h2>
+        <ul class="meta-list">
+          <li><span>作者</span><span>Tianheng Zhu, Yumeng Bai, Zhenhao Wang, Ismaila A. Olaniyi, Zichong Yang, Juntong Peng, Vamsi K. Bandaru, Mario A. Romero, Jiayu Zhu, Wangzhi Li, Gengyue Han, Yongkang Li, Yilin Wang, Jinha Jung, Andrew Tarko, Ziran Wang, Yiheng Feng</span></li><li><span>来源</span><span>arXiv</span></li><li><span>发布时间</span><span>2026-12-03T22:08:12Z</span></li><li><span>分类</span><span>cs.CV</span></li>
+        </ul>
+        <ul class="links"><li><a href="https://arxiv.org/abs/2612.06581v1" target="_blank" rel="noreferrer">论文链接</a></li><li><a href="https://arxiv.org/pdf/2612.06581v1.pdf" target="_blank" rel="noreferrer">PDF 链接</a></li></ul>
+        <div class="summary">
+          <p>**研究背景：**  <br>现有协同感知主要依赖地面车辆与路侧传感器，受遮挡和固定部署位置限制，覆盖范围有限。无人机可提供灵活鸟瞰视角、更广覆盖并减少遮挡，但融合地面与空中感知单元的多模态、多智能体协同感知仍研究不足。AGI-Coop 由此构建真实世界空地基础设施协同感知数据集，以推动该问题研究。</p>
+<p>**研究思路：**  <br>针对地面协同感知覆盖受限、空地多智能体数据缺乏的问题，作者在城市信号交叉口部署两辆测试车、一个路侧设施和两架不同高度、悬停/护航模式的无人机，采集54K同步多智能体帧、超3.6M标注3D框、163K地面LiDAR扫描和84K无人机图像；并用摄影测量对齐流程将无人机图像配准到地面传感器共享度量坐标系。论文进一步在多种智能体配置与融合策略下评测代表性地面及空地协同感知方法，结果表明协同智能体具有优势，无人机观测带来互补收益。</p>
+<p>**局限性：**  <br>当前证据基于单一信号交叉口，摘要未说明天气、光照、交通密度和场景多样性，数据集泛化性仍需验证；基准覆盖范围与具体指标摘要未说明，真实系统闭环验证亦未说明。全数据集和代码将待发表后公开，现阶段可复现性有限。</p>
+<p>**值得关注：**  <br>该工作将无人机纳入路侧-车辆协同感知，并提供共享度量系下的多模态对齐与多配置基准，对自动驾驶遮挡补盲、机器人空地协同、多智能体融合策略评价具有参考价值；其“空中灵活视角+地面基础设施”的任务设定也可能推动真实世界空地协同感知数据与评测规范发展。</p>
+        </div>
+      </div>
+    </section>
+    
+
+    <section class="paper-card">
+      <div class="paper-index">21</div>
+      <div class="paper-body">
+        <h2>团队风险预算下的运动不确定多机器人安全规划</h2>
+        <ul class="meta-list">
+          <li><span>作者</span><span>David Smith Sundarsingh, Venkatraman Renganathan, Yiannis Kantaros</span></li><li><span>来源</span><span>arXiv</span></li><li><span>发布时间</span><span>2026-12-02T16:58:26Z</span></li><li><span>分类</span><span>cs.RO</span></li>
+        </ul>
+        <ul class="links"><li><a href="https://arxiv.org/abs/2612.04167v2" target="_blank" rel="noreferrer">论文链接</a></li><li><a href="https://arxiv.org/pdf/2612.04167v2.pdf" target="_blank" rel="noreferrer">PDF 链接</a></li></ul>
+        <div class="summary">
+          <p>**研究背景：**  <br>多机器人在已知环境导航时，线性动力学受加性高斯噪声影响，碰撞、越界和未达目标均构成风险。若将风险预算固定分配到每一步，可能因团队状态与轨迹差异而过于保守，在同等总预算下难以获得可行方案。</p>
+        </div>
+      </div>
+    </section>
+    
+    </section>
+  </main>
+</body>
+</html>
