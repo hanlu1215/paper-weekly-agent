@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>2026-12-24-文献每日速递</title>
+  <style>
+    :root {
+      --bg: #f5f7fb;
+      --card: #ffffff;
+      --text: #1f2937;
+      --muted: #6b7280;
+      --accent: #0f766e;
+      --border: #dbe4ee;
+      --shadow: 0 18px 45px rgba(15, 23, 42, 0.08);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+      background: linear-gradient(180deg, #eef4ff 0%, #f5f7fb 30%, #f8fafc 100%);
+      color: var(--text);
+    }
+    .page {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 40px 20px 72px;
+    }
+    .hero {
+      background: rgba(255, 255, 255, 0.72);
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(219, 228, 238, 0.9);
+      border-radius: 28px;
+      padding: 28px 28px 24px;
+      box-shadow: var(--shadow);
+      margin-bottom: 28px;
+    }
+    .eyebrow {
+      display: inline-block;
+      color: var(--accent);
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      font-size: 12px;
+      margin-bottom: 10px;
+    }
+    h1 {
+      margin: 0;
+      font-size: clamp(30px, 4vw, 46px);
+      line-height: 1.1;
+    }
+    .hero-meta, .count {
+      color: var(--muted);
+      margin: 12px 0 0;
+      line-height: 1.7;
+    }
+    .paper-grid {
+      display: grid;
+      gap: 18px;
+    }
+    .paper-card {
+      display: grid;
+      grid-template-columns: 72px 1fr;
+      gap: 18px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 22px;
+      box-shadow: var(--shadow);
+    }
+    .paper-index {
+      width: 64px;
+      height: 64px;
+      border-radius: 18px;
+      display: grid;
+      place-items: center;
+      background: linear-gradient(135deg, #0f766e, #14b8a6);
+      color: white;
+      font-size: 24px;
+      font-weight: 800;
+    }
+    .paper-body h2 {
+      margin: 0 0 12px;
+      font-size: 24px;
+      line-height: 1.35;
+    }
+    .meta-list, .links {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 14px;
+    }
+    .meta-list li {
+      display: flex;
+      gap: 12px;
+      margin: 6px 0;
+      color: var(--muted);
+      line-height: 1.6;
+    }
+    .meta-list span:first-child {
+      min-width: 84px;
+      color: var(--text);
+      font-weight: 600;
+    }
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 8px;
+      margin-bottom: 18px;
+    }
+    .links a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .summary {
+      background: #f8fbff;
+      border: 1px solid #d9e6f2;
+      border-radius: 18px;
+      padding: 16px 18px;
+      line-height: 1.8;
+    }
+    .summary p {
+      margin: 0 0 12px;
+      white-space: pre-wrap;
+    }
+    .summary p:last-child {
+      margin-bottom: 0;
+    }
+    .empty {
+      color: var(--muted);
+    }
+    @media (max-width: 720px) {
+      .page { padding: 18px 12px 44px; }
+      .hero, .paper-card { padding: 18px; border-radius: 20px; }
+      .paper-card { grid-template-columns: 1fr; }
+      .paper-index { width: 52px; height: 52px; font-size: 20px; }
+      .meta-list li { display: block; }
+      .meta-list span:first-child { display: block; min-width: 0; margin-bottom: 2px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <header class="hero">
+      <div class="eyebrow">Paper Weekly Agent</div>
+      <h1>2026-12-24-文献每日速递</h1>
+      <p class="hero-meta">生成时间：2026-12-24<br>存档文件：2026-12-24-文献每日速递.html</p>
+      <p class="count">今日新增 19 篇。</p>
+    </header>
+    <section class="paper-grid">
+      
+    <section class="paper-card">
+      <div class="paper-index">1</div>
+      <div class="paper-body">
+        <h2>MERCUR：面向GNSS拒止无人机网络的去中心化时间同步与多普勒仿真器</h2>
+        <ul class="meta-list">
+          <li><span>作者</span><span>Corentin Gautier, Cedric Adjih, Eric Todeschini, Emmanuel Baccelli</span></li><li><span>来源</span><span>arXiv</span></li><li><span>发布时间</span><span>2026-12-22T15:38:51Z</span></li><li><span>分类</span><span>cs.NI</span></li>
+        </ul>
+        <ul class="links"><li><a href="https://arxiv.org/abs/2612.37316v1" target="_blank" rel="noreferrer">论文链接</a></li><li><a href="https://arxiv.org/pdf/2612.37316v1.pdf" target="_blank" rel="noreferrer">PDF 链接</a></li></ul>
+        <div class="summary">
+          <p>**研究背景：**  <br>无人机网络在民用和军用场景中应用广泛，但其长链路、高移动性和空中传播效应使通信协议设计不同于常规无线网络。TDMA适合FANET，但部分场景要求节点角色对称、完全去中心化，并在无GNSS外部参考时完成时间同步。现有仿真器难以同时支持TDMA帧结构、节点间时钟失同步、真实A2A/A2G信道和多普勒效应，制约了协议迭代验证。</p>
+<p>**研究思路：**  <br>针对上述仿真能力缺口，作者提出面向去中心化TDMA无人机网络的仿真器MERCUR，即“韧性协作无人机定时参考的移动感知环境”。论文将其设计与能力同现有工具比较，介绍主要模块，并用对定时误差高度敏感的时间同步协议，在静态和移动场景中演示其用途。摘要未说明具体实验指标或定量结论。</p>
+<p>**局限性：**  <br>摘要显示验证主要停留在仿真层面，未说明是否包含真实飞行或硬件实验；也未给出同步精度、可扩展规模、信道模型校准及计算开销等指标。因此，其结论能否迁移至真实GNSS拒止无人机网络仍需验证，具体局限摘要中未提供足够信息判断。</p>
+<p>**值得关注：**  <br>该工作把去中心化TDMA、时钟漂移、移动信道与多普勒纳入统一仿真，对无人机集群、机器人协同和具身系统的时间同步协议验证有参考价值。后续可关注其是否能作为多机通信与协同控制的仿真测试平台，并补充真实系统对照。</p>
+        </div>
+      </div>
+    </section>
+    
+
+    <section class="paper-card">
+      <div class="paper-index">2</div>
+      <div class="paper-body">
+        <h2>EARMS：基于 3DGS 引导主动数据采集探索未知无线电场</h2>
+        <ul class="meta-list">
+          <li><span>作者</span><span>Zijun Che, Junning Liang, Jiashen Chen, Xiaobo Liu, Chao Shen, Ximin Lyu, Ye Xue</span></li><li><span>来源</span><span>arXiv</span></li><li><span>发布时间</span><span>2026-12-22T11:58:24Z</span></li><li><span>分类</span><span>cs.RO</span></li>
+        </ul>
+        <ul class="links"><li><a href="https://arxiv.org/abs/2612.36877v1" target="_blank" rel="noreferrer">论文链接</a></li><li><a href="https://arxiv.org/pdf/2612.36877v1.pdf" target="_blank" rel="noreferrer">PDF 链接</a></li></ul>
+        <div class="summary">
+          <p>**研究背景：**  <br>无线电地图对保障机器人可靠通信十分关键，但信号强度测量采集成本高。主动无线电建图通过在旅行预算下选择信息量大的位置来提升地图精度，但现有方法常将数据采集与模型学习分离，或依赖离线训练的搜索先验，因而难以在任务执行中随场推断同步调整采集策略。为此，论文提出在线学习与主动采集紧耦合的框架，以提升有限预算下的建图效率。</p>
+<p>**研究思路：**  <br>针对采集与学习割裂的问题，作者提出 EARMS：用基于 3D 高斯泼溅（3DGS）的表示，从任务中获取的接收信号强度测量逐步拟合当前场景；以近似期望信息增益准则筛选测量位置，并用局部 TSP 规划为选中位置排序以缩短行程。为兼顾规划与学习的不同时间尺度，框架维护异步的规划不确定性，计入尚待同化的测量，并在模型更新发布时重新校准。仿真与真实 UAV 实验验证了其可行性；仿真中四个场景下 RSS 预测 MAE 相对各场景最佳规划基线平均降低 23.5%。</p>
+<p>**局限性：**  <br>摘要未说明不同场景规模、室内外环境及障碍物条件下的表现；真实无人机实验的规模、精度增益与基线对比也未给出。异步不确定性维护机制的计算开销及期望信息增益近似的质量尚待验证，摘要中未提供足够信息判断具体局限性。</p>
+<p>**值得关注：**  <br>该工作将 3DGS 可微表示引入无线电场在线学习，并用信息增益指引主动采集，是机器人主动感知与任务级建图中的可借鉴范式。“规划与学习时间尺度不同步”问题及异步不确定性重校准设计，对具身智能的感知、采集和运动耦合系统有方法启示；以 RSS MAE 为核心指标的对比方式也值得后续研究参考。</p>
+        </div>
+      </div>
+    </section>
+    
+
+    <section class="paper-card">
+      <div class="paper-index">3</div>
+      <div class="paper-body">
+        <h2>R2Loc：面向无人机到地图定位的栅格与射线几何方法</h2>
+        <ul class="meta-list">
+          <li><span>作者</span><span>Yibin Ye, Xichao Teng, Shuo Chen, Xiaokai Song, Qifeng Yu, Zhang Li</span></li><li><span>来源</span><span>arXiv</span></li><li><span>发布时间</span><span>2026-12-22T11:41:18Z</span></li><li><span>分类</span><span>cs.CV</span></li>
+        </ul>
+        <ul class="links"><li><a href="https://arxiv.org/abs/2612.36846v1" target="_blank" rel="noreferrer">论文链接</a></li><li><a href="https://arxiv.org/pdf/2612.36846v1.pdf" target="_blank" rel="noreferrer">PDF 链接</a></li></ul>
+        <div class="summary">
+          <p>**研究背景：**  <br>无人机在 GNSS 拒止环境下需要依靠机载视觉图像与地理配准地图（如数字正射影像图 DOM 或卫星图）进行绝对定位，以估计全局位姿。现有方法多依赖图像检索、特征匹配与几何位姿估计的多阶段流程，链条较长；前馈式位姿回归虽更直接，但主流模型面向透视到透视的场景，未显式建模无人机图像与地图之间非对称的几何关系。论文因此提出专门适配该非对称性的框架，试图在保持直接回归优势的同时提升定位精度与先验鲁棒性。</p>
+<p>**研究思路：**  <br>针对上述非对称性，作者提出 Raster-and-Ray 框架：用局部度量栅格坐标编码参考地图 token，用由已知内参导出的相机射线编码无人机图像 token；再通过轻量级视觉条件门控将两类互补几何表示与视觉特征自适应融合，直接回归米级水平位置与完整 3D 朝向，推理时无需额外 3D 场景几何。为缓解位姿先验不确定的问题，引入 Pose-Prior Uncertainty-Aware Pair Construction，在候选地图范围与覆盖重叠度上多样化训练图像对。六个数据集上的实验验证了其定位精度、对不确定先验的鲁棒性及有前景的零样本泛化能力；与基于 RoMa v2 的定位方法相比，推理速度提升 2.7 倍。</p>
+<p>**局限性：**  <br>摘要未说明具体数据来源、地图类型与实机飞行验证情况，也未给出误差指标、对比基准的完整设置及失败案例。零样本泛化仅为“有前景”的表述，跨区域、跨传感器与极端视角的稳定性仍需更多证据；位姿先验不确定度的建模方式与门控模块的可解释性、计算开销分配细节亦未展开。</p>
+<p>**值得关注：**  <br>把几何先验“坐标系化”地显式注入前馈网络（地图用栅格、图像用射线）的思路，对无人机、具身智能体和空地协同定位具有可迁移性；用先验不确定性构造训练对的做法也值得在带噪初始位姿的定位任务中借鉴。单阶段、无额外 3D 几何推理的设定，配合 2.7 倍加速，体现了面向机载实时部署的设计取向。</p>
+        </div>
+      </div>
+    </section>
+    
+
+    <section class="paper-card">
+      <div class="paper-index">4</div>
+      <div class="paper-body">
+        <h2>FoVDet3D: Multi-Camera 3D Object Detection from UAVs without a Fixed 3D Output Region</h2>
+        <ul class="meta-list">
+          <li><span>作者</span><span>Sungjun Shin</span></li><li><span>来源</span><span>arXiv</span></li><li><span>发布时间</span><span>2026-12-22T09:26:46Z</span></li><li><span>分类</span><span>cs.CV, cs.RO</span></li>
+        </ul>
+        <ul class="links"><li><a href="https://arxiv.org/abs/2612.36624v1" target="_blank" rel="noreferrer">论文链接</a></li><li><a href="https://arxiv.org/pdf/2612.36624v1.pdf" target="_blank" rel="noreferrer">PDF 链接</a></li></ul>
+        <div class="summary">
+          <p>In oblique aerial images, vehicles can remain visible well beyond the boundaries of a detector&#x27;s 3D output region. We present FoVDet3D, a multi-camera detector for unmanned aerial vehicles (UAVs) that predicts 3D box centers without specifying this region in advance. Each query predicts the image projection of a box center in one camera and its height above a reference plane. Camera calibration, attitude, and height above the plane then determine the location of the center along the viewing ray. We use image coordinates and relative height for matching and regression. A final pass over higher-resolution features adjusts the image point and recomputes depth at the predicted height. On the official UAV3D task, our single-frame model achieves 0.684 validation mAP and 0.678 test mAP. Across the training and validation splits, 55% of cars meeting our visibility criterion lie outside the official label boundary. We therefore evaluate detection on all visible cars in the validation and test splits. On the visible-car test set, image-plane refinement improves single-frame mAP by 0.012 within 50 m and by 0.155 at 150-200 m. Switching from the official training labels to visible-car labels raises mAP outside the boundary from 0.000 to 0.607. Overall, our single-frame model achieves 0.733 mAP, compared with 0.409 for the official DETR3D implementation at twice its original horizontal range, its best setting on validation.</p>
+        </div>
+      </div>
+    </section>
+    
+
+    <section class="paper-card">
+      <div class="paper-index">5</div>
+      <div class="paper-body">
+        <h2>Multi-Domain Scenario Specification and Simulation</h2>
+        <ul class="meta-list">
+          <li><span>作者</span><span>Mihaela-Larisa Clement, Ezio Bartocci, Michele Chiari, Alessio Gambi, Cristinel Mateis, Dejan Nickovic, Benjamin Rainer</span></li><li><span>来源</span><span>arXiv</span></li><li><span>发布时间</span><span>2026-12-22T08:32:06Z</span></li><li><span>分类</span><span>cs.RO, cs.MA</span></li>
+        </ul>
+        <ul class="links"><li><a href="https://arxiv.org/abs/2612.36544v1" target="_blank" rel="noreferrer">论文链接</a></li><li><a href="https://arxiv.org/pdf/2612.36544v1.pdf" target="_blank" rel="noreferrer">PDF 链接</a></li></ul>
+        <div class="summary">
+          <p>Multi-domain autonomous systems, in which heterogeneous agents, such as unmanned aerial vehicles, ground vehicles, and ships operate together, are becoming central in many critical domains, including disaster response, environmental monitoring, and logistics. Scenario-based testing in simulation environments provides a safe and efficient means of validating these systems across diverse operational situations. However, existing scenario-based testing frameworks predominantly target individual domains and lack support for specifying and executing multi-domain scenarios involving heterogeneous autonomous systems.   We bridge this gap by introducing CommanDSL, a declarative multi-domain scenario specification language and Command, a framework for automatically translating CommanDSL scenario descriptions into high-fidelity simulations. CommanDSL enables the specification of cooperative scenarios in three-dimensional environments by providing typed agents, domain-specific actions, and heading-relative spatial relations to express mission objectives and constraints. Command concretizes CommanDSL scenarios by generating motion plans, executing them through trajectory tracking in physically accurate simulations, and validating the resulting executions using runtime monitoring.   We illustrate CommanDSL and Command by generating seven multi-domain scenarios across five environments. Our experiments demonstrate Command&#x27;s ability to efficiently instantiate and execute valid multi-domain scenarios across different environments and planner configurations, enabling systematic evaluation of heterogeneous multi-agent autonomous systems without modifying the underlying scenario specifications.</p>
+        </div>
+      </div>
+    </section>
+    
+
+    <section class="paper-card">
+      <div class="paper-index">6</div>
+      <div class="paper-body">
+        <h2>SkyWard：无人机视觉语言导航局部几何失效时的视觉前瞻风险学习</h2>
+        <ul class="meta-list">
+          <li><span>作者</span><span>Xiaoyu Zhai, Shuxiang Zhang, Zhuqing Wang</span></li><li><span>来源</span><span>arXiv</span></li><li><span>发布时间</span><span>2026-12-22T03:25:21Z</span></li><li><span>分类</span><span>cs.CV, cs.RO</span></li>
+        </ul>
+        <ul class="links"><li><a href="https://arxiv.org/abs/2612.36200v1" target="_blank" rel="noreferrer">论文链接</a></li><li><a href="https://arxiv.org/pdf/2612.36200v1.pdf" target="_blank" rel="noreferrer">PDF 链接</a></li></ul>
+        <div class="summary">
+          <p>**研究背景：** 户外无人机视觉语言导航中，显式局部三维几何可帮助判断近处障碍净空，但摘要指出，依赖可靠局部线索会降低风险预测器对RGB的敏感性，使其难预见更远危险。这种多模态捷径在局部几何失效或误导时带来风险，论文据此研究几何与视觉输入的受控干预，并力求在局部几何不可靠时保持前瞻风险判断。</p>
+<p>**研究思路：** 作者提出单次前向、多头的Sky</p>
+        </div>
+      </div>
+    </section>
+    
+
+    <section class="paper-card">
+      <div class="paper-index">7</div>
+      <div class="paper-body">
+        <h2>社交辅助空中机器人与合成代理的跨肢体协调训练新范式</h2>
+        <ul class="meta-list">
+          <li><span>作者</span><span>Georgia Kouvoutsakis, Caio Mucchiani, Pamodya Peiris, Elena Kokkoni, Konstantinos Karydis</span></li><li><span>来源</span><span>arXiv</span></li><li><span>发布时间</span><span>2026-12-21T21:36:07Z</span></li><li><span>分类</span><span>cs.RO, cs.HC, eess.SY</span></li>
+        </ul>
+        <ul class="links"><li><a href="https://arxiv.org/abs/2612.35882v1" target="_blank" rel="noreferrer">论文链接</a></li><li><a href="https://arxiv.org/pdf/2612.35882v1.pdf" target="_blank" rel="noreferrer">PDF 链接</a></li></ul>
+        <div class="summary">
+          <p>**研究背景：** 婴儿应变学习环境通常依赖实体交互工具，且只提供单一奖励，交互形式较为静态。空中机器人具备动态三维运动能力，有望提供更动态、更有针对性的奖励，但如何在安全前提下验证这类闭环系统仍是难题。现有工作多聚焦实体工具或单一奖励设计，尚未充分探索“动态奖励+实时动作感知”的闭环训练范式；同时，直接面向婴儿开展试验存在伦理与安全风险。因此，本文试图在受控环境中构建并评估一套闭环应变学习框架，为后续面向脆弱人群部署提供技术与伦理层面的概念验证。</p>
+<p>**研究思路：** 作者围绕“如何安全验证跨肢体协调训练闭环”这一动机，分两阶段展开：先用人形合成代理（HSA）替代婴儿执行并自适应调整踢腿模式，再由社交辅助空中机器人（SA²R）检测模式变化并实时给予针对性奖励。为解决动作识别精度问题，论文比较了启发式滑动窗口方法，并进一步提出基于希尔伯特相位提取与连续相对相位的解析数字信号处理方法，逐样本分类记录信号；同时引入基于学习的方法并在合成噪声数据上测试泛化性。评价指标包括模式分类准确率以及机器人响应的准确率与延迟。结果显示，从离散符号计数转向解析协调空间可提升分类准确率，两种解析方法在噪声增大时均能平稳退化；最后将合成应变学习范式应用于HSA，验证了实时感知与自适应运动行为。整体构成受控环境下的可行性与可重复性验证。</p>
+<p>**局限性：** 该研究目前仍处于受控环境下的概念验证阶段，尚未与真实婴儿交互，面向脆弱人群的实际部署效果、安全性和长期适用性有待后续验证。摘要中的分类与噪声测试多为离线分析，真实系统在动态场景下的端到端性能仍需进一步确认。此外，HSA替代婴儿虽规避了安全风险，但也可能影响对真实婴儿行为多样性的覆盖。</p>
+<p>**值得关注：** 论文将社会辅助空中机器人、人形合成代理与闭环应变学习结合，为具身智能中的“动态奖励+实时动作感知”提供了可借鉴的任务设定；其用合成代理替代脆弱人群做前期验证的思路，兼具工程与伦理价值。评价上同时关注分类准确率、响应延迟与噪声鲁棒性，值得后续人机交互与康复训练研究参考。</p>
+        </div>
+      </div>
+    </section>
+    
+
+    <section class="paper-card">
+      <div class="paper-index">8</div>
+      <div class="paper-body">
+        <h2>多无人机网络回程约束聚合下的上行调度与轨迹联合优化</h2>
+        <ul class="meta-list">
+          <li><span>作者</span><span>Mohammadsadra Rastravesh, Amir Masoud Rabiei</span></li><li><span>来源</span><span>arXiv</span></li><li><span>发布时间</span><span>2026-12-21T18:16:05Z</span></li><li><span>分类</span><span>cs.IT</span></li>
+        </ul>
+        <ul class="links"><li><a href="https://arxiv.org/abs/2612.35395v1" target="_blank" rel="noreferrer">论文链接</a></li><li><a href="https://arxiv.org/pdf/2612.35395v1.pdf" target="_blank" rel="noreferrer">PDF 链接</a></li></ul>
+        <div class="summary">
+          <p>**研究背景：**  <br>无人机辅助无线网络能提供灵活覆盖与按需容量，但实际运行受无人机间与用户间干扰、异构回程机会与回程瓶颈制约，还要求调度能在时隙级落地实现。现有工作往往在干扰、回程可行性和二值调度之间顾此失彼，难以把用户—频段调度、轨迹与功率放在同一框架内联合求解。本文因此研究多无人机、多频段上行场景下的联合优化问题，在多个候选回程供体之间协调，目标是使网络效用最大化且调度方案可实现。</p>
+<p>**研究思路：**  <br>作者将二进制用户—频段调度、无人机轨迹、功率分配与回程可行性耦合建模为混合整数非凸优化问题。为求解，构建基于逐次凸逼近的交替优化框架，保证每次迭代都保持可行性，并使网络效用单调提升至极限点；同时证明用凸聚合回程约束替代逐条回程可行性约束在最优值上无损，求解聚合问题后再做回程选择。为减少对混合整数规划的依赖，论文考察两种调度启发式：诱导精确二值决策的轻量 one-hot 奖励，以及先选定并冻结初始调度、再优化轨迹与功率的频段分离旁路。仿真表明，仅在初始调度阶段调整比例公平权重的旁路方法，在所考察场景中累积和速率较混合整数基线高约 11%。</p>
+<p>**局限性：**  <br>摘要仅报告仿真结果，未说明网络规模、基线配置、算法复杂度与收敛速度；无损性结论依赖聚合回程约束的建模假设，实际异构回程下是否成立仍需验证；约 11% 增益来自特定场景，跨场景与真实系统外场验证尚未见说明。</p>
+<p>**值得关注：**  <br>“约束聚合降维 + 保持可行性的 SCA 交替优化”是可迁移到多机器人集群任务与资源联合规划的通用套路；先调度后轨迹的分层冻结策略为高维混合离散—连续问题提供工程化折中；one-hot 奖励思路提示可微松弛与精确二值决策之间的桥接方式。</p>
+        </div>
+      </div>
+    </section>
+    
+
+    <section class="paper-card">
+      <div class="paper-index">9</div>
+      <div class="paper-body">
+        <h2>Synthetic-to-real machine learning enables retrieval of forest leaf area index from UAV LiDAR</h2>
+        <ul class="meta-list">
+          <li><span>作者</span><span>Tom Jaksztat, Maximilian Sperlich, Matthias Gassilloud, Hannah Weiser, Bernhard Höfle, Simon Lotz, Salim Soltani, Anna Göritz, Julian Frey, Thomas Seifert, Teja Kattenborn</span></li><li><span>来源</span><span>arXiv</span></li><li><span>发布时间</span><span>2026-12-21T17:21:53Z</span></li><li><span>分类</span><span>cs.CV</span></li>
+        </ul>
+        <ul class="links"><li><a href="https://arxiv.org/abs/2612.35271v1" target="_blank" rel="noreferrer">论文链接</a></li><li><a href="https://arxiv.org/pdf/2612.35271v1.pdf" target="_blank" rel="noreferrer">PDF 链接</a></li></ul>
+        <div class="summary">
+          <p>Leaf area index (LAI) is a key input for modeling radiative transfer through forest canopies and ecosystem processes such as photosynthesis and transpiration. However, LAI and its vertical profile cannot be measured directly in the field at stand scale. With advances in procedural growth modeling, synthetic mesh models of trees are becoming more realistic and provide the opportunity to quantify the geometry of tree organs programmatically, including the leaf area. Ray-tracing-based LiDAR simulators enable the use of such mesh models to acquire realistic, synthetic LiDAR data with known reference LAI. Here we combine mesh models obtained from The Grove with drone-like LiDAR simulations obtained with the laser scanning simulator HELIOS++ to generate paired LAI labels and point clouds. We use these synthetic data to train machine learning models for direct LAI retrieval and compare them to a parametric gap-fraction baseline for discrete-return UAV LiDAR. This comparison is based on real DJI Zenmuse L2 LiDAR data against a long-term digital hemispherical photo reference in a mixed temperate forest. Without calibration to field LAI, the best-performing machine learning model trained on synthetic data only outperforms the gap-fraction baseline ($R^2_{1:1}=0.77$ vs. $0.59$; $\mathrm{RMSE}_{1:1}=1.20$ vs. $1.60$ LAI units). Calibration to local measurements increases the model performances, and the best trained model still outperforms the calibrated gap-fraction baseline ($R^2_\text{fit}=0.85$ vs. $0.65$; $\mathrm{RMSE}_\text{fit}=0.97$ vs. $1.48$ LAI units). Our results indicate that synthetic data open up promising avenues for training transferable models for robust retrieval of LAI from LiDAR across biomes and sensing systems.</p>
+        </div>
+      </div>
+    </section>
+    
+
+    <section class="paper-card">
+      <div class="paper-index">10</div>
+      <div class="paper-body">
+        <h2>AgriVFMBench：视觉基础模型能否胜任田间农业机器人？</h2>
+        <ul class="meta-list">
+          <li><span>作者</span><span>Vasileios Tzouras, Paraskevas Pegios, Lazaros Nalpantidis</span></li><li><span>来源</span><span>arXiv</span></li><li><span>发布时间</span><span>2026-12-21T15:33:36Z</span></li><li><span>分类</span><span>cs.CV, cs.RO</span></li>
+        </ul>
+        <ul class="links"><li><a href="https://arxiv.org/abs/2612.35027v1" target="_blank" rel="noreferrer">论文链接</a></li><li><a href="https://arxiv.org/pdf/2612.35027v1.pdf" target="_blank" rel="noreferrer">PDF 链接</a></li></ul>
+        <div class="summary">
+          <p>**研究背景：** 农业机器人需要能在田间稳定工作、在有限算力与能耗下机载运行、并能从少量标注中学习的感知能力。通用视觉基础模型迁移性强，农业专用视觉基础模型也已出现，但现有方法各用各的评测协议，且很少在嵌入式硬件上验证，导致结果难以横向比较，也无法判断谁真正可部署。本文由此提出统一基准，考察视觉基础模型是否已准备好支撑田间农业机器人。</p>
+<p>**研究思路：** 针对评测协议不统一、缺少机载部署考量的问题，作者构建开放基准 AgriVFMBench，涵盖地面机器人、无人机、手持与固定相机共九个数据集的五个田间任务，并在统一协议下评测17个骨干网络，包括通用视觉基础模型、农业视觉基础模型和 ImageNet 预训练模型，同时兼顾感知性能与部署要求。主要结论：通用视觉基础模型仍是农业感知的有力候选，但其适用性取决于任务与部署约束；ConvNeXt-T 等紧凑模型在精度与效率之间较为均衡，适合机载部署；论文据此给出骨干选择建议。</p>
+<p>**局限性：** 摘要未说明具体指标、数据规模、算力与能耗的实测方式，也没有提供真实机器人闭环作业或长期田间运行的验证；基准覆盖的作物、地域与传感器类型是否足够多样、结论能否推广到其他农业任务，均需进一步确认。摘要中未提供足够信息判断具体局限性。</p>
+<p>**值得关注：** 该工作将评测重点从单一精度扩展为任务适配与机载部署约束并重，为农业与野外机器人骨干选择提供了可复用的任务设定与评价范式，也提示未来农业基础模型应面向低算力、少标注的真实场景设计。</p>
+        </div>
+      </div>
+    </section>
+    
+
+    <section class="paper-card">
+      <div class="paper-index">11</div>
+      <div class="paper-body">
+        <h2>以移动性为中心的移动网络联邦学习综述：挑战、分类、应用与开放问题</h2>
+        <ul class="meta-list">
+          <li><span>作者</span><span>Xing Chang, Mohammad S. Obaidat, Muhammad Khurram Khan, Kapal Dev, Kai Han, Abderrahim Benslimane, Jiangtian Nie, Arumugam Nallanathan, Nuocheng Yang, Theodoros A. Tsiftsis, Marie Siew</span></li><li><span>来源</span><span>arXiv</span></li><li><span>发布时间</span><span>2026-12-21T07:02:44Z</span></li><li><span>分类</span><span>cs.NI</span></li>
+        </ul>
+        <ul class="links"><li><a href="https://arxiv.org/abs/2612.34170v1" target="_blank" rel="noreferrer">论文链接</a></li><li><a href="https://arxiv.org/pdf/2612.34170v1.pdf" target="_blank" rel="noreferrer">PDF 链接</a></li></ul>
+        <div class="summary">
+          <p>**研究背景：** 联邦学习可在移动客户端保留原始数据的同时训练共享模型。现有综述多关注通信效率、数据异构和隐私保护，较少以客户端移动性作为组织原则。移动会改变网络拓扑与无线连接，中断更新回传并改变客户端观测，进而影响参与、数据分布与隐私机制，因此需要系统梳理这些相互关联的影响。</p>
+<p>**研究思路：** 论文针对移动场景下更新失败、参与偏差及隐私效用恶化等问题，分析移动性如何影响客户端参与、本地数据分布和隐私保护机制，指出短接触导致的重复上传失败会使受影响客户端数据在训练中代表性不足，并削弱安全聚合恢复份额与差分隐私权衡。作者据此提出以移动性为中心的分类法，涵盖参与管理、数据异构与分布偏移适应、隐私保护；评估各方法假设在移动下是否成立，并比较参与管理中的移动模型与数据集，结合车联网、无人机、低轨卫星和移动机器人应用说明不同移动模式的影响。主要结论是移动性应成为联邦学习系统设计与综述分析的核心维度。</p>
+<p>**局限性：** 摘要未提供综述的文献检索与纳入标准、定量比较框架或真实系统验证细节；应用场景主要作为示例，公共基准和跨域验证仍显不足，具体局限需查阅全文判断。</p>
+<p>**值得关注：** 对机器人与具身智能，移动性带来的短接触窗口、观测分布变化和隐私约束需联合设计参与管理、分布适应与隐私机制；车联网、无人机、卫星和移动机器人场景可作为任务设定与评价设计的参考，也提示未来需建设公共基准与跨域信任机制。</p>
+        </div>
+      </div>
+    </section>
+    
+
+    <section class="paper-card">
+      <div class="paper-index">12</div>
+      <div class="paper-body">
+        <h2>超越异构编队：多域无人机作战的集群之群设计模式</h2>
+        <ul class="meta-list">
+          <li><span>作者</span><span>Abhishek Phadke, Neelakshi Majumdar</span></li><li><span>来源</span><span>arXiv</span></li><li><span>发布时间</span><span>2026-12-21T03:41:10Z</span></li><li><span>分类</span><span>cs.RO</span></li>
+        </ul>
+        <ul class="links"><li><a href="https://arxiv.org/abs/2612.33938v1" target="_blank" rel="noreferrer">论文链接</a></li><li><a href="https://arxiv.org/pdf/2612.33938v1.pdf" target="_blank" rel="noreferrer">PDF 链接</a></li></ul>
+        <div class="summary">
+          <p>**研究背景：**  <br>无人机集群在执行任务时，持续面对平台损失和指挥控制（C2）中断，如何维持任务覆盖是集群韧性的核心需求。现有集中式单集群控制通常依赖固定指挥链和故障切换；当领导者受损、通信退化或遭遇电子战干扰时，其覆盖保持能力可能不足。论文由此探讨在异构组成之外，如何通过“集群之群”的组织设计，在修复滞后、链路受损和干扰条件下保持多域无人机作战的覆盖韧性。</p>
+<p>**研究思路：**  <br>作者在基于智能体的仿真中，用配对公共随机数试验比较集中式单集群（无故障切换、销毁触发或心跳超时切换）与联邦式集群之群（静态索引、空间发射分配、动态重聚类）。基线采用外部目标航迹和仅航点飞控，并以析因实验放松这两项假设。结果显示：快速可靠监督轮询下，集中式故障切换在孤立领导者受击后可追平集群之群；空间分区能在修复滞后或监督链路退化时带来遏制增益；电子战干扰下，静态集群之群的即时射程优势会因局部跟踪、心跳切换或分散部署而消失；动态重聚类在多种尺度和 contested 链路下更稳健，但中继与竞争成本会惩罚过大的子集群数。</p>
+<p>**局限性：**  <br>摘要仅说明采用智能体仿真与配对随机数试验，未说明实飞验证、真实通信与电子战模型、任务场景覆盖及参数敏感性；结论是否能迁移到真实多域系统仍需验证，子集群规模与成本边界也依赖具体假设。</p>
+<p>**值得关注：**  <br>该工作把“集群之群”作为可复用的系统设计模式，而非单纯增加异构平台；其配对试验、故障切换对照和覆盖百分点指标可为集群韧性评测提供参考。动态重聚类、空间分区与成本惩罚的权衡，对多机器人协同、通信受限控制和对抗环境下的任务规划具有启发。</p>
+        </div>
+      </div>
+    </section>
+    
+
+    <section class="paper-card">
+      <div class="paper-index">13</div>
+      <div class="paper-body">
+        <h2>A Crane-Suspended Endpoint Robot for Stabilized Bimanual Physical Interaction</h2>
+        <ul class="meta-list">
+          <li><span>作者</span><span>Fanyi Kong, Gabriele Ribolla, Manuel Catalano, Giorgio Grioli, Francesca Negrello, Antonio Bicchi</span></li><li><span>来源</span><span>arXiv</span></li><li><span>发布时间</span><span>2026-12-20T20:07:58Z</span></li><li><span>分类</span><span>cs.RO, eess.SY</span></li>
+        </ul>
+        <ul class="links"><li><a href="https://arxiv.org/abs/2612.33612v1" target="_blank" rel="noreferrer">论文链接</a></li><li><a href="https://arxiv.org/pdf/2612.33612v1.pdf" target="_blank" rel="noreferrer">PDF 链接</a></li></ul>
+        <div class="summary">
+          <p>Industrial cranes provide large workspaces and high load capacity, but they offer limited capability for dexterous endpoint interaction. This paper presents a crane-suspended aerial manipulation system that combines an industrial crane, a multirotor stabilization module, and a compliant humanoid upper body. The crane provides global positioning and load support, the multirotor damps cable oscillations and regulates the endpoint attitude, and the humanoid upper body performs sensing and bimanual manipulation. A platform-specific model on $\mathbb S^2\times SO(3)$ is used to account for the configuration-dependent center of mass and inertia of the endpoint robot. Based on onboard sensing, an EKF reconstructs the cable and body states, and a stabilizing controller generates thrust and body-moment commands compatible with the standard multirotor. The system is evaluated on a full-scale prototype with a Fassi M20 crane. Experiments show oscillation attenuation, attitude regulation, steady-state tracking of a fixed inclined reference, and four qualitative teleoperated manipulation demonstrations involving object handling, constrained extraction and insertion, and bimanual operations.</p>
+        </div>
+      </div>
+    </section>
+    
+
+    <section class="paper-card">
+      <div class="paper-index">14</div>
+      <div class="paper-body">
+        <h2>OmniCone：紧凑全景几何支撑轻量全向自主飞行</h2>
+        <ul class="meta-list">
+          <li><span>作者</span><span>Jianping Li, Pengfei Wan, Shaonan Yu, Zhongyuan Liu, Xinhang Xu, Muqing Cao, Sebastian Scherer, Lihua Xie</span></li><li><span>来源</span><span>arXiv</span></li><li><span>发布时间</span><span>2026-12-20T15:03:05Z</span></li><li><span>分类</span><span>cs.RO</span></li>
+        </ul>
+        <ul class="links"><li><a href="https://arxiv.org/abs/2612.33360v2" target="_blank" rel="noreferrer">论文链接</a></li><li><a href="https://arxiv.org/pdf/2612.33360v2.pdf" target="_blank" rel="noreferrer">PDF 链接</a></li></ul>
+        <div class="summary">
+          <p>**研究背景：**  <br>小型无人机需要全向感知来支撑狭窄空间内的导航，但传统稠密深度图的计算与存储开销较大，使低功耗机载平台难以同时完成局部引导、轨迹生成和安全性校验。论文希望把多个任务统一到同一个紧凑的全景自由空间描述中，解决小无人机在有限算力和未知场景下安全飞行的问题，并降低感知与规划之间的耦合。</p>
+<p>**研究思路：**  <br>作者提出 OmniCone 框架，对每个角锥用序数生存函数估计自由空间延伸到查询距离的概率，把扫掠体积的包含判断化简为每个相交角锥上的一次距离比较，并给出有限角分辨率和径向分辨率所需的额外净空上界。网络从四张鱼眼图像预测该场并提出停止轨迹，单帧仅需 2.8 GMAC，并采用验证感知损失惩罚越界候选。模型只在仿真场景与公开全景图上训练，在八个真实场景的高斯泼溅孪生环境中，160 个闭环任务的成功率为 95.0%，七个基线中最好的为 80.0%。还在地下车库和建筑通道完成真实飞行，四旋翼最高速度 3.1 m/s，单颗低功耗 RK3588 芯片以 10 Hz 同时运行视觉惯性里程计、飞行控制和 OmniCone。</p>
+<p>**局限性：**  <br>摘要未说明适用范围是否主要限于室内或近距离场景，也未说明高斯泼溅孪生环境的真实性，以及训练和测试场景差异带来的泛化不确定性；基线对比的具体构成、失败案例类型和极端光照条件下的表现均未给出。摘要中未提供足够信息判断具体局限性。</p>
+<p>**值得关注：**  <br>用概率化的自由空间生存函数替代稠密深度，并用理论净空上界约束生成候选，为感知—规划一体化提供了可借鉴思路；验证感知损失的训练方式，以及 10 Hz 单芯片闭环部署评测范式，对低算力无人机和具身智能系统的安全导航研究具有参考价值。</p>
+        </div>
+      </div>
+    </section>
+    
+
+    <section class="paper-card">
+      <div class="paper-index">15</div>
+      <div class="paper-body">
+        <h2>上行用户协作ISAC系统中的无人机深度贝叶斯跟踪</h2>
+        <ul class="meta-list">
+          <li><span>作者</span><span>Renjie He, Meixia Tao, Jianhua Mo</span></li><li><span>来源</span><span>arXiv</span></li><li><span>发布时间</span><span>2026-12-20T02:14:51Z</span></li><li><span>分类</span><span>cs.LG</span></li>
+        </ul>
+        <ul class="links"><li><a href="https://arxiv.org/abs/2612.32740v1" target="_blank" rel="noreferrer">论文链接</a></li><li><a href="https://arxiv.org/pdf/2612.32740v1.pdf" target="_blank" rel="noreferrer">PDF 链接</a></li></ul>
+        <div class="summary">
+          <p>**研究背景：**  <br>上行通感一体化（ISAC）系统允许多个用户设备协作发送参考信号，帮助基站估计机动无人机的三维位置与速度，在低空监控与通信感知融合场景中具有应用价值。但残留同步偏差、UE定位误差使测量模型复杂化，多径传播又带来量测与目标的关联模糊，传统跟踪方法难以同时处理非高斯误差与数据关联不确定性。论文因此构建深度贝叶斯跟踪器，联合推断无人机状态与时变测量误差分布的动态隐变量。</p>
+<p>**研究思路：**  <br>针对上述不确定性，作者将隐变量作为条件归一化流的高斯基均值，从而支持灵活的非高斯误差建模与解析隐变量边缘化；据此提出Rao-Blackwellized粒子滤波，结合学习到的无人机动力学与由关联边缘化量测集似然引导的迭代粒子提议。预测的无人机状态与UE特定隐变量信念再输入深度强化学习策略，联合完成UE选择与子载波分配，形成闭环。高保真射线追踪仿真在不同机动强度、UE定位误差与密度下显示其跟踪精度与鲁棒性优于基线。</p>
+<p>**局限性：**  <br>验证仅基于射线追踪仿真，缺少真实ISAC系统或外场实测；强化学习策略的在线复杂度、训练稳定性与泛化能力摘要未说明；性能对信道建模与同步偏差先验的依赖程度，以及大规模UE下的可扩展性仍需考察。</p>
+<p>**值得关注：**  <br>条件归一化流结合Rao-Blackwellized滤波的思路，可作为非高斯量测与隐变量联合推断的通用模板，迁移至具身智能中的多传感器目标跟踪与不确定感知；将跟踪后验反馈给强化学习做资源分配，也提供了“感知—决策闭环”设计范式。</p>
+        </div>
+      </div>
+    </section>
+    
+
+    <section class="paper-card">
+      <div class="paper-index">16</div>
+      <div class="paper-body">
+        <h2>Relative-PPP: Drift-Suppressed Trajectory Estimation Using Error-Compensated Ionosphere-Free Time-Differenced Carrier Phase</h2>
+        <ul class="meta-list">
+          <li><span>作者</span><span>Daiki Niimi, Taro Suzuki, Junichi Meguro, Yoshiharu Amano</span></li><li><span>来源</span><span>arXiv</span></li><li><span>发布时间</span><span>2026-12-19T15:12:27Z</span></li><li><span>分类</span><span>cs.RO</span></li>
+        </ul>
+        <ul class="links"><li><a href="https://arxiv.org/abs/2612.32261v1" target="_blank" rel="noreferrer">论文链接</a></li><li><a href="https://arxiv.org/pdf/2612.32261v1.pdf" target="_blank" rel="noreferrer">PDF 链接</a></li></ul>
+        <div class="summary">
+          <p>This paper proposes Relative-PPP, a real-time trajectory estimation method using time-differenced carrier phase (TDCP) measurements from a single global navigation satellite system (GNSS) receiver. Precise point positioning (PPP) requires a long convergence period for centimeter-level absolute positioning, whereas TDCP provides precise relative displacements without initial convergence. However, accumulating TDCP-derived displacements leads to drift over time, while cycle slips can significantly degrade trajectory estimation accuracy. Relative-PPP compensates for ionospheric and tropospheric delays and satellite orbit and clock errors using error-compensated ionosphere-free TDCP (EC-IF-TDCP), enabling accurate long-interval constraints in factor graph optimization to suppress drift. Furthermore, a two-dimensional factor combining EC-IF-TDCP and geometry-free TDCP enables frequency-specific cumulative cycle slip estimation without discarding affected observations. Evaluation using five publicly available unmanned aerial vehicle (UAV) flight datasets lasting approximately 20--30 min each demonstrates maximum 3D relative position errors below 0.18 m.</p>
+        </div>
+      </div>
+    </section>
+    
+
+    <section class="paper-card">
+      <div class="paper-index">17</div>
+      <div class="paper-body">
+        <h2>TriNav-UAV：空中视觉语言导航的任务相关行为基准评测</h2>
+        <ul class="meta-list">
+          <li><span>作者</span><span>Jie Qiu, Xun Huang, Linwei Dai, Shijia Zhao, Zhihong Liu, Kezheng Xiong, Weijia Li, Chenyang Fan, Weikang Gu, Chenglu Wen</span></li><li><span>来源</span><span>arXiv</span></li><li><span>发布时间</span><span>2026-12-19T14:03:58Z</span></li><li><span>分类</span><span>cs.CV, cs.AI</span></li>
+        </ul>
+        <ul class="links"><li><a href="https://arxiv.org/abs/2612.32189v1" target="_blank" rel="noreferrer">论文链接</a></li><li><a href="https://arxiv.org/pdf/2612.32189v1.pdf" target="_blank" rel="noreferrer">PDF 链接</a></li></ul>
+        <div class="summary">
+          <p>**研究背景：** 室内空中视觉语言导航是自主无人机在复杂三维环境中运行的基础能力，涵盖类别目标导航、实例目标导航和路线跟随三类任务。同一物体在不同任务中角色不同，会引发不同导航决策，但现有基准通常在不同场景中独立评测，难以区分目标语义与场景变化对智能体动作的影响。论文因此希望构建统一评测基准，在物理条件固定时隔离任务语义的作用，并提升任务适配导航能力。</p>
+<p>**研究思路：** 针对上述混杂因素，作者提出TriNav-UAV，以配对轨迹连接三类任务，提供同步前视RGB-D与全向LiDAR观测及轨迹对齐的物体状态关联；通过跨任务匹配场景和初始位姿，隔离目标语义变化对动作的影响。行为评估发现，智能体能识别目标，却难以将识别转化为任务适配的导航决策。为此提出HOVER，利用RGB-D与LiDAR互补生成任务条件空间证据先验以引导策略。未见场景实验显示，HOVER可跨不同架构提升导航性能。</p>
+<p>**局限性：** 摘要未提供足够信息判断具体局限性。其验证集中于未见场景实验，是否包含真实无人机飞行、具体任务指标、计算开销及失败案例均未说明；真实部署与更广泛环境下的泛化仍需验证。</p>
+<p>**值得关注：** 该工作对具身导航基准设计有启发：用配对轨迹和匹配初始条件控制场景变量，可更清晰地检验任务语义对决策的影响；HOVER体现RGB-D与LiDAR互补及任务条件空间先验的思路，也提示评测应从目标识别转向任务适配行为。</p>
+        </div>
+      </div>
+    </section>
+    
+
+    <section class="paper-card">
+      <div class="paper-index">18</div>
+      <div class="paper-body">
+        <h2>UAV-RVOS：在线航拍指代视频目标分割基准与表征适配</h2>
+        <ul class="meta-list">
+          <li><span>作者</span><span>Kai Ye, Guangyue Meng, Jianghang Lin, Jiayi Ji, Pingyang Dai, Liujuan Cao</span></li><li><span>来源</span><span>arXiv</span></li><li><span>发布时间</span><span>2026-12-19T02:34:45Z</span></li><li><span>分类</span><span>cs.CV, cs.AI</span></li>
+        </ul>
+        <ul class="links"><li><a href="https://arxiv.org/abs/2612.31850v1" target="_blank" rel="noreferrer">论文链接</a></li><li><a href="https://arxiv.org/pdf/2612.31850v1.pdf" target="_blank" rel="noreferrer">PDF 链接</a></li></ul>
+        <div class="summary">
+          <p>**研究背景：** 在线指代视频目标分割要求新帧到达时依据语言描述分割目标，仅利用当前与过去视觉观测。现有 RVOS 基准对真实低空无人机视频覆盖有限，而小目标、外观相似实例和航拍视角变化使语言引导分割更困难；同时，预训练视频分割模型与航拍域差异大、领域监督有限，直接适配不够有效。论文因此构建 UAV-RVOS 基准，并探索参数高效的域适配方法。</p>
+<p>**研究思路：** 作者先提出包含 671 段真实无人机视频、1,899 个视频-文本-掩码对和 93,178 个唯一标注采样帧的 UAV-RVOS，以评估该场景。针对域差异和监督不足，提出基于冻结 SAM3 的 AeroFuse：在检测通路中对语言条件多尺度视觉表征进行空间 token 级语言交互和表达级、尺度特定特征调制，同时保留预训练分割与在线跟踪</p>
+        </div>
+      </div>
+    </section>
+    
+
+    <section class="paper-card">
+      <div class="paper-index">19</div>
+      <div class="paper-body">
+        <h2>What Persists Across Directions? Shared Temporal Modeling for Event-Based Tiny Object Detection</h2>
+        <ul class="meta-list">
+          <li><span>作者</span><span>Wuzhou Quan, Mingqiang Wei</span></li><li><span>来源</span><span>arXiv</span></li><li><span>发布时间</span><span>2026-12-18T23:53:03Z</span></li><li><span>分类</span><span>cs.CV</span></li>
+        </ul>
+        <ul class="links"><li><a href="https://arxiv.org/abs/2612.31763v1" target="_blank" rel="noreferrer">论文链接</a></li><li><a href="https://arxiv.org/pdf/2612.31763v1.pdf" target="_blank" rel="noreferrer">PDF 链接</a></li></ul>
+        <div class="summary">
+          <p>A distant drone can cross several pixels without triggering the same pixel in consecutive time bins. Yet a small region can remain active throughout the crossing, whichever way the drone flies. This local persistence offers a common cue for detecting tiny objects across motion directions. On EV-UAV, we freeze an encoder trained on all four motion directions, then train a linear classifier on events from one direction and test it on the other three. Temporal context improves transfer at both intermediate encoder stages, where a cell can capture repeated target activity while limiting background clutter. We use this shared cue to build AnisoLine, a sparse detector that identifies the events generated by tiny objects. A spatial filter captures local shape, while a temporal filter reads activity at a fixed location. Each additional time step requires just one weight matrix per block. With 153K parameters, AnisoLine-Tiny achieves 92.21% event IoU and detects 95.85% of target instances in 50 ms windows. On four Raspberry Pi 4B cores, the quantized model processes recordings at twice real time.</p>
+        </div>
+      </div>
+    </section>
+    
+    </section>
+  </main>
+</body>
+</html>
